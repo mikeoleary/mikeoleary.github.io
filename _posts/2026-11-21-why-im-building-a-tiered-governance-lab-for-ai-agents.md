@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Why I'm building a tiered governance lab for AI agents"
+title: "Agent Governance 00: Tiered Governance Lab"
 date: 2026-11-21
 toc: true
 tags: ["kubernetes", "ai-agents", "oauth", "identity", "governance"]
@@ -21,7 +21,7 @@ excerpt: "AI agents need a standard identity story. This series documents my att
 
 | Part | Title |
 |------|-------|
-| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents|
+| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
 | [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
 
 

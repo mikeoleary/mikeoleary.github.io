@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "OAuth for the infrastructure person"
+title: "Agent Governance 01: OAuth for infra people"
 date: 2026-11-22
 toc: true
 tags: ["kubernetes", "ai-agents", "oauth", "oidc", "identity"]
@@ -21,9 +21,8 @@ excerpt: "The four-character model that made OAuth make sense to me, mapped to t
 
 | Part | Title |
 |------|-------|
-| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents|
+| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
 | [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
-
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium.jpeg"></a>
