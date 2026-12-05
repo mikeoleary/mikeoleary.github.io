@@ -23,9 +23,11 @@ excerpt: "The four-character model that made OAuth make sense to me, mapped to t
 |------|-------|
 | [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
 | [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
+| [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
+| [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
 
 <figure>
-    <a href="/assets/ai-agent-governance-series/ai-agent-header-medium.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium.jpeg"></a>
+    <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-01.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-01.jpeg"></a>
     <figcaption>Agents work on behalf of humans.</figcaption>
 </figure>
 
