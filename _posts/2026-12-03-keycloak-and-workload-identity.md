@@ -4,7 +4,7 @@ date: 2026-12-03
 toc: true
 tags: ["kubernetes", "keycloak", "spire", "spiffe", "identity", "aks"]
 series: ["Governing AI agents on Kubernetes"]
-summary: "Standing up the identity foundation: AKS, Keycloak via the K8s Operator, and SPIRE so agent pods have cryptographic identity without static secrets."
+excerpt: "Standing up the identity foundation: AKS, Keycloak via the K8s Operator, and SPIRE so agent pods have cryptographic identity without static secrets."
 ---
 
 <!-- NEEDS-REVIEW checklist (delete before publishing)
@@ -24,6 +24,7 @@ summary: "Standing up the identity foundation: AKS, Keycloak via the K8s Operato
 | [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
 | [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
 | [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
+| [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"></a>

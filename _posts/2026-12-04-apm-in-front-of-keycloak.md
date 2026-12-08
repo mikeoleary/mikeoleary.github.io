@@ -4,7 +4,7 @@ date: 2026-12-04
 toc: true
 tags: ["kubernetes", "f5", "bigip", "apm", "keycloak", "oidc", "oauth"]
 series: ["Governing AI agents on Kubernetes"]
-summary: "Configuring BIG-IP APM as an OIDC relying party trusting Keycloak — the object chain, three gotchas, and what a working login looks like."
+excerpt: "Configuring BIG-IP APM as an OIDC relying party trusting Keycloak — the object chain, three gotchas, and what a working login looks like."
 ---
 
 <!-- NEEDS-REVIEW checklist (delete before publishing)
@@ -23,6 +23,7 @@ summary: "Configuring BIG-IP APM as an OIDC relying party trusting Keycloak — 
 | [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
 | [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
 | [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
+| [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-03.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-03.jpeg"></a>
@@ -231,4 +232,4 @@ Nothing governs agents yet. Next we will build the ungoverned baseline — the t
 
 ### What's next
 
-[Post 04: The ungoverned baseline](/posts/04-the-ungoverned-baseline) — building the mock services and agents, and cataloguing everything that's wrong with static credentials before we fix it.
+[Post 04: The ungoverned baseline]({% post_url 2026-12-07-the-ungoverned-baseline %}) — building the mock services and agents, and cataloguing everything that's wrong with static credentials before we fix it.
