@@ -25,6 +25,7 @@ excerpt: "Standing up the identity foundation: AKS, Keycloak via the K8s Operato
 | [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
 | [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
 | [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
+| [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"></a>

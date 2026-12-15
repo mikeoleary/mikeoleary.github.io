@@ -24,6 +24,7 @@ excerpt: "Building three mock services and three agents with static credentials 
 | [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
 | [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
 | [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
+| [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-04.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-04.jpeg"></a>
@@ -145,4 +146,4 @@ The governance work in Phases 3–5 is not abstract hardening. Each control is t
 
 ## What's next
 
-[Post 05: A gateway in the path — tier 1](/posts/05-a-gateway-in-the-path-tier-1) — putting an enforcement point between agents and services, and requiring authenticated agent identity for the first time.
+[Post 05: A gateway in the path — tier 1]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) — putting an enforcement point between agents and services, and requiring authenticated agent identity for the first time.
