@@ -33,6 +33,7 @@ gallery:
 | [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
 | [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
 | [Post 06]({% post_url 2026-12-15-dynamic-client-registration %}) | Dynamic Client Registration |
+| [Post 07]({% post_url 2026-12-23-per-agent-creds-and-policy %}) | Per-agent creds and policy |
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-05.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-05.jpeg"></a>
