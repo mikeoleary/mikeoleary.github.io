@@ -3,6 +3,8 @@ layout: single
 title: "Agent Governance 00: Tiered Governance Lab"
 date: 2026-11-21
 toc: true
+sidebar:
+  nav: "agent-governance"
 tags: ["kubernetes", "ai-agents", "oauth", "identity", "governance"]
 series: ["Governing AI agents on Kubernetes"]
 excerpt: "AI agents need a standard identity story. This series documents my attempt to build one, in public, on Kubernetes — with every mistake included."
@@ -17,18 +19,8 @@ excerpt: "AI agents need a standard identity story. This series documents my att
 - [ ] The three-tier table: check that "blast radius" framing is how you want to explain it
 -->
 
-*This is a series of posts on AI Agent Governance*
-
-| Part | Title |
-|------|-------|
-| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
-| [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
-| [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
-| [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
-| [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
-| [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
-| [Post 06]({% post_url 2026-12-15-dynamic-client-registration %}) | Dynamic Client Registration |
-| [Post 07]({% post_url 2026-12-23-per-agent-creds-and-policy %}) | Per-agent creds and policy |
+**Post 00 of 8** · Governing AI Agents on Kubernetes
+{: .notice--info}
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-00.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-00.jpeg"></a>

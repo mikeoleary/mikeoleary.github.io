@@ -1,0 +1,23 @@
+---
+---
+// Pull in the full Minimal Mistakes stylesheet
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+// Reduce article body text only — leaves menus, titles, home page untouched
+.page__content p,
+.page__content li,
+.page__content td,
+.page__content th {
+  font-size: 0.8rem;
+}
+
+// Keep code at a readable monospace size
+.page__content pre, .page__content code {
+  font-size: 0.85em;
+}
+
+// Override Minimal Mistakes' default uppercase on sidebar nav titles
+.nav__title {
+  text-transform: none;
+}

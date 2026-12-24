@@ -2,6 +2,8 @@
 title: "Agent Governance 02: Keycloak and workload identity"
 date: 2026-12-03
 toc: true
+sidebar:
+  nav: "agent-governance"
 tags: ["kubernetes", "keycloak", "spire", "spiffe", "identity", "aks"]
 series: ["Governing AI agents on Kubernetes"]
 excerpt: "Standing up the identity foundation: AKS, Keycloak via the K8s Operator, and SPIRE so agent pods have cryptographic identity without static secrets."
@@ -16,18 +18,8 @@ excerpt: "Standing up the identity foundation: AKS, Keycloak via the K8s Operato
 - [ ] Every command was verified against what actually ran, not what was planned
 -->
 
-*This is a series of posts on AI Agent Governance*
-
-| Part | Title |
-|------|-------|
-| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
-| [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
-| [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
-| [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
-| [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
-| [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
-| [Post 06]({% post_url 2026-12-15-dynamic-client-registration %}) | Dynamic Client Registration |
-| [Post 07]({% post_url 2026-12-23-per-agent-creds-and-policy %}) | Per-agent creds and policy |
+**Post 02 of 8** · Governing AI Agents on Kubernetes
+{: .notice--info}
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-02.jpeg"></a>

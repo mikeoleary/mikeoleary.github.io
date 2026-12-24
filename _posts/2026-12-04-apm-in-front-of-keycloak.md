@@ -2,6 +2,8 @@
 title: "Agent Governance 03: APM in front of Keycloak"
 date: 2026-12-04
 toc: true
+sidebar:
+  nav: "agent-governance"
 tags: ["kubernetes", "f5", "bigip", "apm", "keycloak", "oidc", "oauth"]
 series: ["Governing AI agents on Kubernetes"]
 excerpt: "Configuring BIG-IP APM as an OIDC relying party trusting Keycloak — the object chain, three gotchas, and what a working login looks like."
@@ -15,18 +17,8 @@ excerpt: "Configuring BIG-IP APM as an OIDC relying party trusting Keycloak — 
 - [ ] CVE-2026-94127: this post says the OAuth Client/RP path is not affected. Verify this claim against the CVE advisory before publishing.
 -->
 
-*This is a series of posts on AI Agent Governance*
-
-| Part | Title |
-|------|-------|
-| [Post 00]({% post_url 2026-11-21-why-im-building-a-tiered-governance-lab-for-ai-agents %}) | Why I’m building a tiered governance lab for AI agents |
-| [Post 01]({% post_url 2026-11-22-oauth-for-the-infrastructure-person %}) | OAuth for the infrastructure person |
-| [Post 02]({% post_url 2026-12-03-keycloak-and-workload-identity %}) | Keycloak and workload identity |
-| [Post 03]({% post_url 2026-12-04-apm-in-front-of-keycloak %}) | APM in front of Keycloak |
-| [Post 04]({% post_url 2026-12-07-the-ungoverned-baseline %}) | The ungoverned baseline |
-| [Post 05]({% post_url 2026-12-14-gateway-in-path-tier-1 %}) | A gateway in the path - Tier 1 |
-| [Post 06]({% post_url 2026-12-15-dynamic-client-registration %}) | Dynamic Client Registration |
-| [Post 07]({% post_url 2026-12-23-per-agent-creds-and-policy %}) | Per-agent creds and policy |
+**Post 03 of 8** · Governing AI Agents on Kubernetes
+{: .notice--info}
 
 <figure>
     <a href="/assets/ai-agent-governance-series/ai-agent-header-medium-03.jpeg"><img src="/assets/ai-agent-governance-series/ai-agent-header-medium-03.jpeg"></a>

@@ -17,3 +17,23 @@ main:
   #  url: /collection-archive/
   #- title: "External Link"
   #  url: https://google.com
+
+agent-governance:
+  - title: "Series: Governing AI Agents"
+    children:
+      - title: "00 · Tiered governance lab"
+        url: "/why-im-building-a-tiered-governance-lab-for-ai-agents/"
+      - title: "01 · OAuth for infra people"
+        url: "/oauth-for-the-infrastructure-person/"
+      - title: "02 · Keycloak + workload identity"
+        url: "/keycloak-and-workload-identity/"
+      - title: "03 · APM in front of Keycloak"
+        url: "/apm-in-front-of-keycloak/"
+      - title: "04 · The ungoverned baseline"
+        url: "/the-ungoverned-baseline/"
+      - title: "05 · Gateway in the path"
+        url: "/gateway-in-path-tier-1/"
+      - title: "06 · Dynamic client registration"
+        url: "/dynamic-client-registration/"
+      - title: "07 · Per-agent creds and policy"
+        url: "/per-agent-creds-and-policy/"
